@@ -7,7 +7,7 @@
 *基于微针阵列的可穿戴电化学传感系统 · 嵌入式AI · 医疗电子*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0705--7793-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0705-7793)
-[![Email](https://img.shields.io/badge/Email-zhangyuanjie@sjtu.edu.cn-blue?logo=microsoft-outlook&logoColor=white)](mailto:zhangyuanjie@sjtu.edu.cn)
+[![Email](https://img.shields.io/badge/Email-Zhangyuanjie__SJTU@163.com-blue?logo=microsoft-outlook&logoColor=white)](mailto:Zhangyuanjie_SJTU@163.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ZhangYuanJie--SJTU-181717?logo=github)](https://github.com/ZhangYuanJie-SJTU)
 
 </div>
