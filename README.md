@@ -8,6 +8,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0705--7793-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0705-7793)
 [![Email](https://img.shields.io/badge/Email-Zhangyuanjie__SJTU@163.com-blue?logo=microsoft-outlook&logoColor=white)](mailto:Zhangyuanjie_SJTU@163.com)
+[![About](https://img.shields.io/badge/About-Me-blue)](https://zhangyuanjie-sjtu.github.io/html-pages/about-me/)
 [![GitHub](https://img.shields.io/badge/GitHub-ZhangYuanJie--SJTU-181717?logo=github)](https://github.com/ZhangYuanJie-SJTU)
 
 </div>
