@@ -9,9 +9,20 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0705--7793-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0705-7793)
 [![Email](https://img.shields.io/badge/Email-Zhangyuanjie__SJTU@163.com-blue?logo=microsoft-outlook&logoColor=white)](mailto:Zhangyuanjie_SJTU@163.com)
 [![About](https://img.shields.io/badge/About-Me-blue)](https://zhangyuanjie-sjtu.github.io/html-pages/about-me/)
-[![GitHub](https://img.shields.io/badge/GitHub-ZhangYuanJie--SJTU-181717?logo=github)](https://github.com/ZhangYuanJie-SJTU)
+[![GitHub](https://img.shields.io/badge/GitHub-ZhangYuanJie--SJTU-181717?logo=github&logoColor=white)](https://github.com/ZhangYuanJie-SJTU)
+[![爱发电](https://img.shields.io/badge/爱发电-支持我的开源工具-8A5CF5?logo=githubsponsors&logoColor=white)](https://afdian.com/a/zhang54zyj)
 
 </div>
+
+---
+
+## 支持我的创作
+
+我在爱发电公开了创作主页，用于发布开源工具进展、接受社区支持：
+
+**👉 https://afdian.com/a/zhang54zyj**
+
+近期作品：**LaTeXtool** —— 面向科研人员的离线公式识别与转换工具箱。截图 / 手写 → LaTeX，一键导出 MathML / SVG / PNG，并可直接插入 WPS / Word 成为原生公式。工具的免费额度、Pro 权益与更新计划均在爱发电主页说明。
 
 ---
 
@@ -25,7 +36,7 @@
 
 ## 研究方向
 
-```
+```text
 微针制备 → 电化学传感 → 生物标志物识别 → 电路集成 → 嵌入式智能
   DRIE        DPV/EIS       代谢物/离子      AFE/PWB      边缘AI推理
   微模塑       电流法        激素/药代       BLE/NFC      闭环反馈
@@ -55,6 +66,7 @@
 
 | 项目 | 简介 | 链接 |
 |------|------|------|
+| **LaTeXtool** | 离线公式识别与转换工具箱，支持 WPS / Word 原生公式插入 | [爱发电主页](https://afdian.com/a/zhang54zyj) |
 | **微针综述** | 全链路综述论文，覆盖 91 篇文献 (2021-2026) | [→](https://github.com/ZhangYuanJie-SJTU/microneedle-review) |
 | **SCI-writer** | Claude Code Skill，11 阶段综述论文自动化编排系统 | [→](https://github.com/ZhangYuanJie-SJTU/SCI-writer-skill) |
 | **毕业设计** | 面向心律失常老人的可穿戴多体征监护系统 (ESP32-S3 + TFLite) | [→](https://github.com/ZhangYuanJie-SJTU/graduation-project) |
@@ -66,7 +78,7 @@
 ## 技术栈
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+ <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
   <img src="https://img.shields.io/badge/MATLAB-FF8C00?style=for-the-badge&logo=mathworks&logoColor=white" />
